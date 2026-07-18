@@ -1,0 +1,20 @@
+{
+  "name": "davydany-skills",
+  "description": "Skills for Engineers with Deadlines — pragmatic, ship-it-under-pressure workflows for Claude Code.",
+  "version": "0.1.0",
+  "author": {
+    "name": "David Daniel",
+    "email": "davydany@gmail.com"
+  },
+  "homepage": "https://github.com/davydany/skills",
+  "repository": "https://github.com/davydany/skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "claude-code",
+    "engineering",
+    "productivity",
+    "adr",
+    "planning"
+  ]
+}

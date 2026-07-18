@@ -1,0 +1,19 @@
+{
+  "name": "davydany",
+  "owner": {
+    "name": "David Daniel",
+    "email": "davydany@gmail.com"
+  },
+  "metadata": {
+    "description": "Skills for Engineers with Deadlines",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "davydany-skills",
+      "source": "./",
+      "description": "Skills for Engineers with Deadlines — pragmatic, ship-it-under-pressure workflows for Claude Code.",
+      "version": "0.1.0"
+    }
+  ]
+}

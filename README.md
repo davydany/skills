@@ -17,14 +17,15 @@ claude plugin marketplace add davydany/skills
 claude plugin install davydany-skills@davydany
 ```
 
-That's it — the skills below activate automatically when they're relevant, or you can invoke them
-by name.
+That's it. Most skills activate automatically when they're relevant; a few are manual-only and
+run when you invoke them by name (noted in the table below).
 
 ## Skills
 
 | Skill | What it does |
 |-------|--------------|
 | **adr-discipline** | Records significant, hard-to-reverse technical decisions as dated ADRs in `docs/adrs/` (`YYYY-MM-DD-<slug>.md`) — context, options, decision, consequences. Stops you from re-litigating the same argument twice. |
+| **understand-code-structure** | *Manual only:* `/understand-code-structure [focus-area]`. Builds a mental model of an unfamiliar codebase — features, modules, relationships, data model, deployment architecture — then emits a browsable HTML walkthrough with Mermaid diagrams and both top-down and bottom-up views. Leaves behind `CONTEXT.md` and `MODULES.md` so the next session skips the rediscovery cost. |
 | **daily-planner** | A start/end-of-day ritual. **Morning:** pulls tasks from your tracker(s), ranks by deadline and effort, and time-boxes them against the hours you actually have — flagging what's at risk. **Evening:** reviews what shipped, rolls unfinished work forward, and captures lessons. Source-agnostic: `tasks/todo.md`, chat, GitHub Issues, Jira, Linear, calendar-aware. |
 
 More skills will land here over time — each one earning its place by removing friction from a real
@@ -35,6 +36,8 @@ deadline.
 - **Capacity is the constraint.** Plans that ignore available hours are wishes.
 - **Write down the *why*.** The decision is visible in the code; the reasoning isn't. ADRs fix that.
 - **Minimal by default.** No skill adds tooling or ceremony until it pays for itself (YAGNI).
+- **Pay the discovery cost once.** Understanding a codebase is expensive; write the map down so
+  nobody re-derives it.
 - **Name the slip out loud.** The most valuable output is "this won't fit" while there's still time
   to react.
 
@@ -48,10 +51,12 @@ davydany-skills/
 ├── skills/
 │   ├── adr-discipline/
 │   │   └── SKILL.md
-│   └── daily-planner/
-│       ├── SKILL.md
-│       └── references/
-│           └── task-sources.md
+│   ├── daily-planner/
+│   │   ├── SKILL.md
+│   │   └── references/
+│   │       └── task-sources.md
+│   └── understand-code-structure/
+│       └── SKILL.md
 ├── LICENSE
 └── README.md
 ```

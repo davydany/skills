@@ -1,7 +1,7 @@
 {
   "name": "davydany-skills",
   "description": "Skills for Engineers with Deadlines — pragmatic, ship-it-under-pressure workflows for Claude Code.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": {
     "name": "David Daniel",
     "email": "davydany@gmail.com"
